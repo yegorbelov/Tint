@@ -1,0 +1,99 @@
+Hello	Привет
+How are you?	Как дела?
+Good morning	Доброе утро
+Good night	Спокойной ночи
+Thank you	Спасибо
+Please	Пожалуйста
+Yes	Да
+No	Нет
+I love you	Я тебя люблю
+What is your name?	Как тебя зовут?
+Nice to meet you	Рад познакомиться
+See you later	Увидимся
+I am fine	У меня всё хорошо
+Where are you?	Где ты?
+I do not understand	Я не понимаю
+Can you help me?	Ты можешь мне помочь?
+How much does it cost?	Сколько это стоит?
+What time is it?	Который час?
+I am hungry	Я голоден
+I am tired	Я устал
+It is cold today	Сегодня холодно
+The weather is nice	Хорошая погода
+I like music	Мне нравится музыка
+I study at university	Я учусь в университете
+She reads books	Она читает книги
+We went to the park	Мы пошли в парк
+The cat is sleeping	Кот спит
+Open the door, please	Открой дверь, пожалуйста
+Close the window	Закрой окно
+I need water	Мне нужна вода
+This is my friend	Это мой друг
+I will call you later	Я позвоню тебе позже
+Happy birthday!	С днём рождения!
+Merry Christmas!	С Рождеством!
+Have a good trip!	Счастливого пути!
+I am learning Russian	Я учу русский
+English is difficult sometimes	Английский иногда сложный
+The book is on the table	Книга на столе
+My phone is broken	Мой телефон сломан
+I forgot my keys	Я забыл ключи
+Do you speak English?	Ты говоришь по-английски?
+I speak a little Russian	Я немного говорю по-русски
+Where is the station?	Где вокзал?
+I missed the bus	Я опоздал на автобус
+The train is late	Поезд опаздывает
+I bought a ticket	Я купил билет
+The food tastes good	Еда вкусная
+I do not eat meat	Я не ем мясо
+Coffee or tea?	Кофе или чай?
+I prefer tea	Я предпочитаю чай
+It is raining	Идёт дождь
+Snow is white	Снег белый
+Summer is hot	Лето жаркое
+Winter is cold	Зима холодная
+I work from home	Я работаю из дома
+The meeting starts at ten	Встреча начинается в десять
+Send me an email	Напиши мне на почту
+The internet is slow today	Интернет сегодня медленный
+I lost my wallet	Я потерял кошелёк
+Call the police!	Вызовите полицию!
+I feel sick	Мне плохо
+Take care of yourself	Береги себя
+Congratulations!	Поздравляю!
+Good luck!	Удачи!
+I am sorry	Прости
+Excuse me	Извините
+What does this mean?	Что это значит?
+Repeat, please	Повтори, пожалуйста
+Speak slowly	Говори медленно
+I agree	Я согласен
+I disagree	Я не согласен
+That is interesting	Это интересно
+I do not know	Я не знаю
+Maybe later	Может быть позже
+Right now	Прямо сейчас
+Yesterday was busy	Вчера было занято
+Tomorrow is a holiday	Завтра праздник
+See you tomorrow	До завтра
+Have a nice weekend!	Хороших выходных!
+I am from Russia	Я из России
+She lives in Moscow	Она живёт в Москве
+London is a big city	Лондон — большой город
+The map is useful	Карта полезная
+Turn left	Поверни налево
+Turn right	Поверни направо
+Go straight	Иди прямо
+Stop here	Остановись здесь
+The hotel is full	Отель полон
+I need a room	Мне нужна комната
+Two tickets, please	Два билета, пожалуйста
+Is this seat free?	Это место свободно?
+I have a reservation	У меня бронь
+The password is wrong	Неверный пароль
+Save the file	Сохрани файл
+The battery is low	Низкий заряд батареи
+I will try my best	Я постараюсь
+Never give up	Никогда не сдавайся
+Dream big	Мечтай смело
+Learning languages is fun	Учить языки весело
